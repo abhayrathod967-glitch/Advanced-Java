@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Register</title>
+</head>
+<body>
+
+<h2>Student Registration</h2>
+
+
+<form action="StudentServlet" method="post">
+
+    <input type="hidden" name="action" value="register">
+
+    Student ID: <input type="number" name="student_id" required><br><br>
+    Student Name: <input type="text" name="student_name" required><br><br>
+    Mobile: <input type="text" name="student_mobile" required><br><br>
+    Address: <input type="text" name="student_address" required><br><br>
+    Password: <input type="password" name="password" required><br><br>
+
+    <button type="submit">Register</button>
+</form>
+
+</body>
+</html>
